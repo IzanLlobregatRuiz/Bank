@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bank", "Bank\Bank.csproj", "{6EA91EE0-CAE0-45F6-AD56-9EA6FD199BF3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankTests", "BankTests\BankTests.csproj", "{3A8C9D72-C338-4D65-8101-BEFE09A1C384}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestJugador", "TestJugador\TestJugador.csproj", "{072C73F3-6ABC-4826-9E08-6E9652A24B93}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6EA91EE0-CAE0-45F6-AD56-9EA6FD199BF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6EA91EE0-CAE0-45F6-AD56-9EA6FD199BF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6EA91EE0-CAE0-45F6-AD56-9EA6FD199BF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6EA91EE0-CAE0-45F6-AD56-9EA6FD199BF3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3A8C9D72-C338-4D65-8101-BEFE09A1C384}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A8C9D72-C338-4D65-8101-BEFE09A1C384}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A8C9D72-C338-4D65-8101-BEFE09A1C384}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A8C9D72-C338-4D65-8101-BEFE09A1C384}.Release|Any CPU.Build.0 = Release|Any CPU
+		{072C73F3-6ABC-4826-9E08-6E9652A24B93}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{072C73F3-6ABC-4826-9E08-6E9652A24B93}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{072C73F3-6ABC-4826-9E08-6E9652A24B93}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{072C73F3-6ABC-4826-9E08-6E9652A24B93}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3B6D6C4A-26F1-4B28-8D3E-76FE56C12F2B}
+	EndGlobalSection
+EndGlobal
